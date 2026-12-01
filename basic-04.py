@@ -12,5 +12,6 @@ print(text)
 #走訪每個元素by 
 #for i in str1:
 #    print(f"current character= {i}")
-      
+
+
       
