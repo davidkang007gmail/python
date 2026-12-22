@@ -36,6 +36,10 @@ slow_function2()
 @timer_decorator
 def test():
     time.sleep(4)
-    print("test decorator.....")
+    return [n for n in range(2, 10001)
+            if all(n % d for d in range(2, int(n ** 0.5) + 1))]
 
-test()
+list_prime = test()
+
+for value in list_prime:
+    print(f"{value} ,")
